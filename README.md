@@ -68,61 +68,61 @@ The global life and disability insurance administration software market is estim
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Odoo Community HR, Benefits & Insurance (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community HR, Benefits & Insurance (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and HCM platform offering employee contract benefits, salary-rule insurance deductions, and extensible policy tracking modules.
 
-- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
+- **[Paperless-ngx (`paperless-ngx/paperless-ngx`)](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers)  
   GPL-3.0 document management system for OCR indexing and secure archiving of policy schedules, medical claim documentation, and beneficiary forms.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   GPL-3.0 open-source ERP for double-entry accounting, payroll deduction ledgers, and multi-entity benefits cost allocation.
 
-- **[NocoBase (`nocobase/nocobase`)](https://github.com/nocobase/nocobase)** [![GitHub stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
+- **[NocoBase (`nocobase/nocobase`)](https://github.com/nocobase/nocobase)** [![GitHub_Stars](https://img.shields.io/github/stars/nocobase/nocobase?style=social&color=white)](https://github.com/nocobase/nocobase/stargazers)  
   AGPL-3.0 plugin-driven open-source low-code platform to build custom employee benefits enrollment portals and claims trackers.
 
-- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
+- **[Temporal (`temporalio/temporal`)](https://github.com/temporalio/temporal)** [![GitHub_Stars](https://img.shields.io/github/stars/temporalio/temporal?style=social&color=white)](https://github.com/temporalio/temporal/stargazers)  
   MIT-licensed durable execution platform ideal for orchestrating long-running Evidence of Insurability (EOI) approvals, policy renewals, and disability claim workflows.
 
-- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
+- **[TigerBeetle (`tigerbeetle/tigerbeetle`)](https://github.com/tigerbeetle/tigerbeetle)** [![GitHub_Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers)  
   Apache-2.0 high-performance distributed financial accounting database suited for high-throughput insurance premium ledgers and reserve accounting.
 
-- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
+- **[Flowable (`flowable/flowable-engine`)](https://github.com/flowable/flowable-engine)** [![GitHub_Stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social&color=white)](https://github.com/flowable/flowable-engine/stargazers)  
   Apache-2.0 BPMN 2.0, CMMN case management, and DMN decision engine ideal for orchestrating Evidence of Insurability (EOI) approvals and long-term disability claims workflows.
 
-- **[Frappe HR & Employee Benefits (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR & Employee Benefits (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 open-source HR and payroll suite supporting flexible employee benefit allocations, insurance premium salary deductions, claims, and self-service enrollment.
 
-- **[Camunda / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
+- **[Camunda / Zeebe (`camunda/camunda`)](https://github.com/camunda/camunda)** [![GitHub_Stars](https://img.shields.io/github/stars/camunda/camunda?style=social&color=white)](https://github.com/camunda/camunda/stargazers)  
   Open-source workflow and decision automation platform orchestrating multi-step policy underwriting, medical review tasks, and claim lifecycle state machines.
 
-- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
+- **[Corteza (`cortezaproject/corteza`)](https://github.com/cortezaproject/corteza)** [![GitHub_Stars](https://img.shields.io/github/stars/cortezaproject/corteza?style=social&color=white)](https://github.com/cortezaproject/corteza/stargazers)  
   Apache-2.0 metadata-driven low-code platform for building custom policy administration portals, broker CRMs, and case management workflows.
 
-- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger (`formancehq/ledger`)](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Apache-2.0 programmable financial ledger and Numscript engine automating multi-party premium splits, policy reserves, and disability claim disbursements.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed open-source guided-interview and document assembly system used to generate policy certificates, beneficiary designation forms, and disability claim packets.
 
-- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk (`blnkfinance/blnk`)](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Apache-2.0 open-source double-entry ledger core suited for tracking insurance premium collections, escrow reserves, employer/employee split contributions, and claim payouts.
 
-- **[chainladder-python (`casact/chainladder-python`)](https://github.com/casact/chainladder-python)** [![GitHub stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers)  
+- **[chainladder-python (`casact/chainladder-python`)](https://github.com/casact/chainladder-python)** [![GitHub_Stars](https://img.shields.io/github/stars/casact/chainladder-python?style=social&color=white)](https://github.com/casact/chainladder-python/stargazers)  
   MPL-2.0 open-source Casualty Actuarial Society library for loss reserving, IBNR (Incurred But Not Reported) disability claim triangle projections, and actuarial analytics.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   AGPL-3.0 rules-as-code engine used to model statutory disability benefits, social insurance eligibility, and salary-replacement formulas as testable Python packages.
 
-- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
+- **[lifelib (`lifelib-dev/lifelib`)](https://github.com/lifelib-dev/lifelib)** [![GitHub_Stars](https://img.shields.io/github/stars/lifelib-dev/lifelib?style=social&color=white)](https://github.com/lifelib-dev/lifelib/stargazers)  
   MIT-licensed open-source Python actuarial modeling library providing transparent cash-flow projection models for life insurance, annuities, solvency, and mortality valuation.
 
-- **[OpenL Tablets (`openl-tablets/openl-tablets`)](https://github.com/openl-tablets/openl-tablets)** [![GitHub stars](https://img.shields.io/github/stars/openl-tablets/openl-tablets?style=social&color=white)](https://github.com/openl-tablets/openl-tablets/stargazers)  
+- **[OpenL Tablets (`openl-tablets/openl-tablets`)](https://github.com/openl-tablets/openl-tablets)** [![GitHub_Stars](https://img.shields.io/github/stars/openl-tablets/openl-tablets?style=social&color=white)](https://github.com/openl-tablets/openl-tablets/stargazers)  
   LGPL-2.1 open-source Business Rules Management System (BRMS) widely used by life and disability insurers to author, test, and execute complex underwriting, rating, and benefit-tier rules in Excel-like decision tables.
 
-- **[modelx (`fumitoh/modelx`)](https://github.com/fumitoh/modelx)** [![GitHub stars](https://img.shields.io/github/stars/fumitoh/modelx?style=social&color=white)](https://github.com/fumitoh/modelx/stargazers)  
+- **[modelx (`fumitoh/modelx`)](https://github.com/fumitoh/modelx)** [![GitHub_Stars](https://img.shields.io/github/stars/fumitoh/modelx?style=social&color=white)](https://github.com/fumitoh/modelx/stargazers)  
   LGPL-3.0 Python framework for building auditable, spreadsheet-like actuarial models used in life and disability reserve calculations and pricing.
 
-- **[OpenUnderwriter (`OpenUnderwriter/OpenUnderwriter`)](https://github.com/OpenUnderwriter/OpenUnderwriter)** [![GitHub stars](https://img.shields.io/github/stars/OpenUnderwriter/OpenUnderwriter?style=social&color=white)](https://github.com/OpenUnderwriter/OpenUnderwriter/stargazers)  
+- **[OpenUnderwriter (`OpenUnderwriter/OpenUnderwriter`)](https://github.com/OpenUnderwriter/OpenUnderwriter)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenUnderwriter/OpenUnderwriter?style=social&color=white)](https://github.com/OpenUnderwriter/OpenUnderwriter/stargazers)  
   AGPL-3.0 full-lifecycle open-source Insurance Policy Administration System (PAS) supporting policy quoting, underwriting rules, billing, claims processing, and document generation.
 
 ## 🤝 How to Contribute
